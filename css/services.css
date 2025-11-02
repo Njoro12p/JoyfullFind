@@ -1,0 +1,96 @@
+h1{
+
+    text-align: center;
+    color: brown;
+}
+
+#heading1{
+
+    font-size:40px ;
+    background-color: black;
+    color: rgb(245, 245, 245);
+    text-align: center;
+}
+
+.paraghraph{
+    font-size: 20px;
+    text-align: justify;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+#vip{
+
+background-color: rgb(217, 255, 0);
+display: flex;
+padding: 40px;
+margin: 30px;
+border-radius: 20px;
+}
+
+
+#vip:hover{
+
+    background-color: rgb(28, 25, 230);
+    color: rgb(226, 16, 16);
+}
+
+#vip img{
+
+    width: 300px;
+    height: 200px;
+    border-radius: 20px;
+    margin-right: 30px;
+}
+
+
+#suprises{
+
+    display: flex;
+
+}
+
+#suprises img{
+
+    width: 300px;
+    height: 200px;
+    border-radius: 20px;
+    margin-right: 30px;
+}
+
+
+.services {
+  display: flex;
+  gap: 30px;
+  padding: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+
+}
+
+.service-card {
+  width: 300px;
+  text-align: center;
+  padding: 20px;
+}
+
+.service-card img {
+  width: 100%;
+  max-width: 260px;
+  height: auto;
+  margin-bottom: 15px;
+}
+
+.service-card h2 {
+  margin-bottom: 10px;
+  font-size: 24px;
+}
+
+.service-card ul {
+  text-align: left;
+  margin: 0 auto;
+  display: inline-block;
+}
+
+
+

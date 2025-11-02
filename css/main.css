@@ -1,0 +1,28 @@
+h1{
+    color: #0f4949;
+    font-size: 50px;
+    text-shadow: 4px 4px 8px #6c0e0e;
+}
+
+button{
+    background-color: #1212e6;
+    color: #f4f0f0;
+    width: 200px;
+    padding: 20px;
+    margin-left: 40px;
+    border-radius: 10px;
+
+}
+
+
+button:hover{
+
+    background-color: blue;
+    color: #6c0e0e;
+}
+
+img{
+
+    width: 350px;
+    height: 350px;
+}
